@@ -4,8 +4,8 @@
 
   <h1>Zambian Voice Overs</h2>
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+  <p>bold creative.</p>
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+  <a href="https://vision27media.com/apps">Start building</a>
 
 </div>
